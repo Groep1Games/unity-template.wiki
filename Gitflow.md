@@ -1,10 +1,10 @@
-## branches
+## Branches
 We gebruiken drie verschillende soorten branches
 -  ``` main ``` De laatste gemergde versie van het project
 - ``` feature/ ``` Branches die gemaakt zijn voor userstories
 - ``` hotfix/ ``` Branches voor kleine veranderingen, voornamelijk voor bug fixes
 
-## commit conventions
+## Commit conventions
 Commits worden altijd in het engels geschreven
 
 Commit format:
