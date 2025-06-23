@@ -1,4 +1,4 @@
-# Unity wiki!
+# Template wiki
 
 - [Trello](Trello)
 - [Notulen](Notulen)
